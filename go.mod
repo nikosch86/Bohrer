@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/go-acme/lego/v4 v4.35.2
-	github.com/letsencrypt/challtestsrv v1.4.2
+	github.com/letsencrypt/challtestsrv v1.5.0
 	golang.org/x/crypto v0.59.0
 )
 
